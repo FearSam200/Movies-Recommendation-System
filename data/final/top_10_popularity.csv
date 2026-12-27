@@ -1,0 +1,11 @@
+rank,movie_id,average_rating,vote_count,weighted_rating,title,genres,release_year
+1,318,4.429022082018927,317,4.337459602964814,"Shawshank Redemption, The (1994)",Crime|Drama,1994.0
+2,858,4.2890625,192,4.162493622921899,"Godfather, The (1972)",Crime|Drama,1972.0
+3,2959,4.272935779816514,218,4.161575932326106,Fight Club (1999),Action|Crime|Drama|Thriller,1999.0
+4,260,4.231075697211155,251,4.137000372014015,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi,1977.0
+5,50,4.237745098039215,204,4.123749365454095,"Usual Suspects, The (1995)",Crime|Mystery|Thriller,1995.0
+6,296,4.197068403908795,307,4.121515279700287,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller,1994.0
+7,527,4.225,220,4.11978179522225,Schindler's List (1993),Drama|War,1993.0
+8,2571,4.192446043165468,278,4.110118371868512,"Matrix, The (1999)",Action|Sci-Fi|Thriller,1999.0
+9,1196,4.2156398104265405,211,4.10750463621805,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi,1980.0
+10,356,4.164133738601824,329,4.095747481516562,Forrest Gump (1994),Comedy|Drama|Romance|War,1994.0
