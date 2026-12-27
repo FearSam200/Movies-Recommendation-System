@@ -21,9 +21,7 @@ def load_recommender():
     )
 
     genre_matrix = vectorizer.fit_transform(movies["genres"])
-    similarity_matrix = cosine_similarity(genre_matrix)
-
-    return movies, similarity_matrix
+    return movies, genre_matrix
 
 
 st.set_page_config(
@@ -35,7 +33,7 @@ st.set_page_config(
 st.title("🎬 Movie Recommendation System")
 st.write("Choose a movie to receive 10 similar recommendations.")
 
-movies, similarity_matrix = load_recommender()
+movies, genre_matrix = load_recommender()
 
 selected_title = st.selectbox(
     "Select a movie",
@@ -44,10 +42,12 @@ selected_title = st.selectbox(
 
 selected_index = movies.index[movies["title"] == selected_title][0]
 
-scores = pd.Series(
-    similarity_matrix[selected_index],
-    index=movies.index,
-)
+similarity_scores = cosine_similarity(
+    genre_matrix[selected_index],
+    genre_matrix,
+).ravel()
+
+scores = pd.Series(similarity_scores, index=movies.index)
 
 scores = scores.drop(selected_index)
 top_indices = scores.sort_values(ascending=False).head(10).index
@@ -63,5 +63,5 @@ st.dataframe(
         ["title", "genres", "release_year", "similarity"]
     ],
     hide_index=True,
-    use_container_width=True,
+    width="stretch",
 )
