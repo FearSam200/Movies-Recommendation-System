@@ -135,7 +135,25 @@ It uses the cleaned movie dataset to:
 1. Display a searchable movie selection list
 2. Compare the selected movie with every other movie
 3. Return the 10 most similar movies
-4. Display genres, release year, and similarity score
+4. Display movie posters, genres, release year, and similarity score
+
+### Add movie posters
+
+The app uses [TMDB](https://www.themoviedb.org/) to retrieve poster images.
+The movie dataset does not contain poster URLs, so a TMDB API key is required.
+
+For local use:
+
+1. Copy `.streamlit/secrets.toml.example` to
+   `.streamlit/secrets.toml`.
+2. Replace the example value with your TMDB API key.
+
+For Streamlit Community Cloud:
+
+1. Open the app's **Settings**.
+2. Add a secret named `TMDB_API_KEY`.
+3. Paste your TMDB API key as the value.
+4. Reboot the app.
 
 ## Project files
 
